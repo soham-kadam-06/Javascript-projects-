@@ -1,0 +1,52 @@
+#myH1{
+    text-align: center;
+}
+
+#CountLabel{
+    display: block;
+    text-align: center;
+    font-size: 100px;
+}
+
+#btncontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.button{
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover{
+    background-color: #0056b3;
+}
+
+#CountLabel{
+    display:block;
+
+    width:180px;
+    height:120px;
+
+    border:2px solid #333;
+    border-radius:10px;
+
+    font-size:60px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:20px auto;
+
+    background-color:#f3f3f3;
+}

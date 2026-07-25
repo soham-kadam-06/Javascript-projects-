@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id = "myH1"> Enter the radius of circle</h1>
+    <label for="radius">Radius:</label>
+    <input type="text" id="radius" name="radius">
+    <button id="calculateBtn">Calculate Area</button>
+    <p id="result"></p>
+    <script>
+        document.getElementById("calculateBtn").addEventListener("click", function() {
+            var radius = parseFloat(document.getElementById("radius").value);
+            if (isNaN(radius) || radius < 0) {
+                document.getElementById("result").textContent = "Please enter a valid positive number for the radius.";
+            } else {
+                var area = Math.PI * Math.pow(radius, 2);
+                document.getElementById("result").textContent = "The area of the circle is: " + area.toFixed(2);
+            }
+        });
+    </script>
+</body>
+</html>
