@@ -1,0 +1,27 @@
+#mylable {
+    display: block;
+    text-align: center;
+    font-size: 24px;
+}
+
+#btncontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#myButton {
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+#myButton:hover {
+    background-color: #0056b3;
+}
